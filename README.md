@@ -1,6 +1,6 @@
 
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/cesail?theme=dark&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/cesail?theme=light,dark&?border=10&radius=20)
 
 <!--
 **cesail/cesail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
