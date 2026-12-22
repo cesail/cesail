@@ -2,7 +2,7 @@ My [home page](https://cesail.github.io/).
 
 My [LeetCode](https://leetcode.com/u/cesail/) progress:
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/cesail?contest=true&font=baloo&theme=light,dark&border=10&radius=20&extensions=contest&t=2345)
+![LeetCode Stats](https://leetcard.jacoblin.cool/cesail?ext=contest&font=baloo&theme=light,dark&border=10&radius=20&extensions=contest&t=2345)
 
 <!--
 **cesail/cesail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
