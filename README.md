@@ -1,6 +1,6 @@
-My [home page](https://cesail.github.io/).
+Welcome to my GitHub page. You can also visit my [personal site](https://cesail.github.io/).
 
-My [LeetCode](https://leetcode.com/u/cesail/) progress:
+I sometimes do data structure & algorithm questions and SQL questions on LeetCode, and I occasionally post my solutions. My [LeetCode](https://leetcode.com/u/cesail/) progress:
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/cesail?font=baloo&theme=forest&border=10&radius=20)
 
